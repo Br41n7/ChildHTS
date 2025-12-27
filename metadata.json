@@ -1,0 +1,7 @@
+{
+  "name": "TotTracker - Advanced Child Health & Immunization Card",
+  "description": "A comprehensive digital health card for tracking child immunizations, growth milestones, and expert health advice powered by Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
